@@ -1037,7 +1037,7 @@ br.br-pc { display: none; }
   .cta-choices { grid-template-columns: repeat(3, 1fr); }
   .float-cta { display: none; }
   .hero__sub { font-size: 19px; }
-  .hero__collage { grid-template-columns: repeat(4, 1fr); }
+  .hero__collage { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (min-width: 1024px) {
