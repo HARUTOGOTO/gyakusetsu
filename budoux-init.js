@@ -19,7 +19,7 @@ var SELECTORS = [
   '.member__role', '.member__bio', '.venue__desc',
   '.faq summary', '.faq__a', '.faq-close',
   '.closing-head', '.closing-sub', '.cta-choice__d', '.flow__body > span',
-  '.footer__info', '.form-card .form-note', '.field label',
+  '.footer__info', '.form-card .form-note', '.form-fallback', '.field label',
   '.guarantee', '.btn-note'
 ];
 

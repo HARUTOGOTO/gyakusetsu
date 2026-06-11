@@ -408,70 +408,13 @@
       </ol>
     </div>
 
-    <div class="contact-strip">
-      <div class="contact-line"><span class="k">メール</span><a class="v" href="mailto:ryoya.kudaka@teambanca.com">ryoya.kudaka@teambanca.com</a></div>
-    </div>
-
-    <div class="cta-choices">
-      <button type="button" class="cta-choice" data-want="資料希望">
-        <span class="cta-choice__t">資料請求</span>
-        <span class="cta-choice__d">まずは詳細資料を受け取る</span>
-      </button>
-      <button type="button" class="cta-choice" data-want="質問のみ">
-        <span class="cta-choice__t">質問</span>
-        <span class="cta-choice__d">気になる点を聞いてみる</span>
-      </button>
-      <a href="#schedule" class="cta-choice is-primary" id="cta-meeting">
-        <span class="cta-choice__t">打ち合わせを予約<span class="arrow">→</span></span>
-        <span class="cta-choice__d">30分・対面/オンライン｜お申し込みに必須</span>
+    <div class="form-card form-card--cta" id="form-card">
+      <h3>お申し込み・お問い合わせ</h3>
+      <p class="form-note">下のフォームからお申し込み・資料請求・ご質問を承ります。3営業日以内に担当よりご返信します。しつこい営業は一切ありません。</p>
+      <a href="https://forms.gle/eR22kzjdRPJKAp4F9" class="btn btn-lg btn-block" target="_blank" rel="noopener noreferrer">
+        申し込みフォームへ進む<span class="arrow">→</span>
       </a>
-    </div>
-
-    <div class="form-card" id="form-card">
-      <div id="form-fields">
-        <h3>お問い合わせ・資料請求</h3>
-        <p class="form-note">＊は必須項目です。「送信する」を押すとメールソフトが起動します。いただいた情報は本件のご連絡以外には使用しません。</p>
-        <form id="contact-form" novalidate>
-          <div class="field">
-            <label for="f-name">お名前<span class="req">＊必須</span></label>
-            <input type="text" id="f-name" name="name" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="f-company">会社名<span class="req">＊必須</span></label>
-            <input type="text" id="f-company" name="company" autocomplete="organization" required>
-          </div>
-          <div class="field">
-            <label for="f-email">メールアドレス<span class="req">＊必須</span></label>
-            <input type="email" id="f-email" name="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="f-tel">電話番号<span class="opt">任意</span></label>
-            <input type="tel" id="f-tel" name="tel" autocomplete="tel">
-          </div>
-          <div class="field">
-            <label for="f-message">お問い合わせ内容<span class="opt">任意</span></label>
-            <textarea id="f-message" name="message" placeholder="ご質問・ご要望などご自由にご記入ください"></textarea>
-          </div>
-          <div class="field">
-            <label>ご希望の対応<span class="opt">複数選択可</span></label>
-            <div class="checkset">
-              <label class="checkbox"><input type="checkbox" name="want" value="資料希望"><span>詳細資料が欲しい</span></label>
-              <label class="checkbox"><input type="checkbox" name="want" value="オンライン打合せ"><span>オンラインで打ち合わせしたい(30分)</span></label>
-              <label class="checkbox"><input type="checkbox" name="want" value="対面打合せ"><span>対面で打ち合わせしたい(30分)</span></label>
-              <label class="checkbox"><input type="checkbox" name="want" value="質問のみ"><span>まずは質問だけしたい</span></label>
-            </div>
-          </div>
-          <div class="form-submit">
-            <button type="submit" class="btn btn-lg btn-block">送信する<span class="arrow">→</span></button>
-          </div>
-        </form>
-      </div>
-
-      <div id="form-success" class="form-success hidden">
-        <div class="ico">✓</div>
-        <h3>メールソフトを起動しました</h3>
-        <p>入力内容を反映したメールが開きます。そのまま<b>送信</b>すれば、お問い合わせ完了です。<br>うまく開かない場合は、お手数ですが <a href="mailto:ryoya.kudaka@teambanca.com">ryoya.kudaka@teambanca.com</a> 宛に直接ご連絡ください。</p>
-      </div>
+      <p class="form-fallback">フォームが開けない場合は、メールでもご連絡いただけます：<br><a href="mailto:ryoya.kudaka@teambanca.com">ryoya.kudaka@teambanca.com</a></p>
     </div>
   </div>
 </section>
@@ -510,4 +453,3 @@
 <script src="app.js"></script>
 </body>
 </html>
-
